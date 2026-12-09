@@ -14,7 +14,7 @@ Kotlin과 Jetpack Compose를 중심으로 Android 개발을 공부하고 있습�
 
 <p align="center">
   <a href="https://github.com/OnulDo/Onuldo_FE">
-    <img src="./oneuldoo-main.png" width="100%" alt="오늘두 대표 이미지" />
+    <img src="./oneuldoo-main.png" width="70%" alt="오늘두 대표 이미지" />
   </a>
 </p>
 
@@ -28,25 +28,7 @@ CameraX와 알림 기능을 활용한 Android 애플리케이션 프로젝트입
 
 ---
 
-### 02. mogiMap | 서울 모기 지수 서비스
-
-<p align="center">
-  <a href="https://github.com/UMC-10th-Hackathon-TeamC/frontend">
-    <img src="./mogimap-main.png" width="100%" alt="mogiMap 대표 이미지" />
-  </a>
-</p>
-
-서울의 모기 지수 정보를 제공하는 Android 팀 프로젝트입니다.
-
-- **구현 범위:** Jetpack Compose 기반 UI와 Retrofit, DataStore를 다룬 프로젝트입니다.
-- **협업 방식:** GitHub, Notion, Discord와 Figma를 활용했습니다.
-- **현재 상태:** 팀 프로젝트를 완료했습니다.
-
-`Kotlin` `Jetpack Compose` `DataStore` `Retrofit`
-
----
-
-### 03. DALM | AI 사진 매칭 앱
+### 02. DALM | AI 사진 매칭 앱
 
 서로 다른 사람의 사진에서 닮은 순간을 발견하고, 한 장의 엽서를 주고받는 Flutter 팀 프로젝트입니다.
 
@@ -58,6 +40,24 @@ CameraX와 알림 기능을 활용한 Android 애플리케이션 프로젝트입
 `Flutter` `Dart` `Riverpod` `REST API` `Clean Architecture` `MVVM`
 
 [Frontend Repository](https://github.com/Team-DALM/DALM-Frontend)
+
+---
+
+### 03. mogiMap | 서울 모기 지수 서비스
+
+<p align="center">
+  <a href="https://github.com/UMC-10th-Hackathon-TeamC/frontend">
+    <img src="./mogimap-main.png" width="70%" alt="mogiMap 대표 이미지" />
+  </a>
+</p>
+
+서울의 모기 지수 정보를 제공하는 Android 팀 프로젝트입니다.
+
+- **구현 범위:** Jetpack Compose 기반 UI와 Retrofit, DataStore를 다룬 프로젝트입니다.
+- **협업 방식:** GitHub, Notion, Discord와 Figma를 활용했습니다.
+- **현재 상태:** 팀 프로젝트를 완료했습니다.
+
+`Kotlin` `Jetpack Compose` `DataStore` `Retrofit`
 
 ---
 
