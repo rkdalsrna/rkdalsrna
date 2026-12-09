@@ -46,16 +46,18 @@ CameraX와 알림 기능을 활용한 Android 애플리케이션 프로젝트입
 
 ---
 
-### 03. MovieLog | 영화 감상 기록 서비스
+### 03. DALM | AI 사진 매칭 앱
 
-영화 감상 기록을 관리하는 Flutter 애플리케이션과 Java 백엔드 프로젝트입니다.
+서로 다른 사람의 사진에서 닮은 순간을 발견하고, 한 장의 엽서를 주고받는 Flutter 팀 프로젝트입니다.
 
-- **구현 범위:** Flutter와 Dart 기반 모바일 앱, Java 기반 백엔드로 구성했습니다.
-- **현재 상태:** 앱과 백엔드 저장소를 공개하고 개발을 이어가고 있습니다.
+- **구현 범위:** Flutter와 Riverpod 기반 UI, REST API 연동, 로그인, 사진 업로드·조회, 알림 및 개인정보·안전 기능을 다뤘습니다.
+- **구조:** Feature-first Clean Architecture와 MVVM 구조를 적용했습니다.
+- **협업 방식:** GitHub와 Figma를 활용해 팀 단위로 개발하고 있습니다.
+- **현재 상태:** Android와 iOS를 지원하는 앱을 개발하고 있습니다.
 
-`Flutter` `Dart` `Java`
+`Flutter` `Dart` `Riverpod` `REST API` `Clean Architecture` `MVVM`
 
-[App Repository](https://github.com/rkdalsrna/movielog) · [Backend Repository](https://github.com/rkdalsrna/movielog-backend)
+[Frontend Repository](https://github.com/Team-DALM/DALM-Frontend)
 
 ---
 
