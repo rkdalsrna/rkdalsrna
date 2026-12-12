@@ -84,6 +84,8 @@ Android에서 시작해 Flutter로 iOS까지 범위를 넓히고 있습니다.
 | | |
 |:---|:---|
 | **유형** | Flutter 팀 프로젝트 (iOS · Android) |
+| **팀 구성** | 5명 · Frontend 2 · Backend 1 · AI 2 |
+| **역할** | **Frontend** |
 | **배포** | **iOS App Store 출시 완료** · Android 배포 진행 중 |
 | **구현** | Riverpod 기반 UI, REST API 연동, 로그인, 사진 업로드·조회, 알림, 개인정보·안전 기능 |
 | **구조** | Feature-first Clean Architecture · MVVM |
@@ -107,6 +109,8 @@ Android에서 시작해 Flutter로 iOS까지 범위를 넓히고 있습니다.
 | | |
 |:---|:---|
 | **유형** | Android 팀 프로젝트 · 완료 |
+| **팀 구성** | 10명 · Frontend 4 · Backend 4 · PM 1 · Designer 1 |
+| **역할** | **Frontend** · 홈, 파티 기능 구현 |
 | **구현** | Jetpack Compose 기반 UI, CameraX 촬영, 서버 API 연동, 알림 |
 | **협업** | GitHub · Notion · Discord · Figma |
 | **기술** | `Kotlin` `Jetpack Compose` `CameraX` `Coroutines` `Retrofit` `FCM` |
