@@ -77,8 +77,9 @@ Android에서 시작해 Flutter로 iOS까지 범위를 넓히고 있습니다.
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/kr/app/%EB%8B%AE-dalm/id6845113881"><img src="https://img.shields.io/badge/Download%20on%20the%20App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store에서 다운로드" /></a>
-  <img src="https://img.shields.io/badge/Google%20Play-Coming%20Soon-9E9E9E?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play 출시 예정" />
+  <a href="https://apps.apple.com/kr/app/%EB%8B%AE-dalm/id6845113881"><img src="https://img.shields.io/badge/Download%20on%20the%20App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App Store에서 다운로드" /></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Google%20Play-Coming%20Soon-9E9E9E?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play 출시 예정" />
 </p>
 
 | | |
