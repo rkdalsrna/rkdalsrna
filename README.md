@@ -6,7 +6,6 @@
 
 사용자가 자연스럽게 쓸 수 있는 모바일 화면과 기능을 만듭니다.
 
-<a href="https://github.com/rkdalsrna"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://apps.apple.com/kr/app/%EB%8B%AE-dalm/id6845113881"><img src="https://img.shields.io/badge/%EB%8B%AE%20DALM-App%20Store%20%EC%B6%9C%EC%8B%9C-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="닮 DALM App Store 출시" /></a>
 
 </div>
