@@ -65,7 +65,7 @@ Kotlin과 Jetpack Compose를 중심으로 Android 개발 역량을 쌓고 있습
 
 ## Projects
 
-### 닮 DALM &nbsp;·&nbsp; App Store 출시
+### 닮 DALM &nbsp;·&nbsp; App Store 출시 · Google Play 심사 진행 중
 
 > 하루 한 장의 사진을 남기면, 서로 다른 사람의 사진 속에서 닮은 순간을 찾아 주고 엽서를 주고받는 AI 사진 매칭 앱
 
