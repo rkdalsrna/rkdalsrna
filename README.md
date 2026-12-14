@@ -1,10 +1,10 @@
 # 강민구 | Android Developer
 
-안녕하세요. 가천대학교 컴퓨터공학과에 다니고 있는 강민구입니다.
+안녕하세요, 가천대학교 컴퓨터공학과에 다니고 있는 강민구입니다.
 
-Android로 모바일 개발을 시작해 지금은 Flutter까지 다루고 있습니다. 혼자 만드는 것보다 팀에서 하나의 앱을 끝까지 완성하는 일을 좋아하고 그렇게 만든 앱을 스토어에 출시해 봤습니다.
+Kotlin과 Jetpack Compose로 Android 개발을 시작했고 지금은 Flutter로 iOS까지 함께 만들고 있습니다. 올해 팀원들과 만든 앱을 처음으로 App Store에 출시했습니다.
 
-기능이 동작하는지만큼이나 처음 쓰는 사람이 망설이지 않고 쓸 수 있는지를 고민하는 편입니다. 만든 앱이 실제 사용자 손에 닿게 하는 개발자가 되는 것이 목표입니다.
+새로운 기술은 작은 기능부터 직접 구현하고 기록하며 익히는 편입니다. 다음 앱도 스토어까지 가져가는 것이 목표입니다.
 
 [![App Store](https://img.shields.io/badge/%EB%8B%AE_DALM-App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/kr/app/%EB%8B%AE-dalm/id6845113881)
 
